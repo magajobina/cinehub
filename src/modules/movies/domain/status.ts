@@ -1,0 +1,1 @@
+const statuses = ["in_air", "trending", "rejected"] as const;
